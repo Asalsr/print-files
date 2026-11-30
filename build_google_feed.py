@@ -29,6 +29,6 @@ for s in slugs:
             "identifier_exists": "no", "google_product_category": "500044",
             "product_type": "Art prints > " + kind, "size": size, "shipping_label": label,
         })
-with open("feed.tsv", "w", newline="", encoding="utf8") as f:
+with open("google-feed.tsv", "w", newline="", encoding="utf8") as f:
     w = csv.DictWriter(f, cols, delimiter="\t"); w.writeheader(); w.writerows(rows)
 print(len(slugs), "works,", len(rows), "items")
